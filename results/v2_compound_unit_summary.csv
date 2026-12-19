@@ -1,0 +1,5 @@
+﻿method,MIKTAR,BIRIM,MALZEME,EXACT,EXACT_pct
+Regex_once,13,5,5,5,38.46
+Regex_sonra,13,13,13,13,100.0
+spaCy_once,13,5,13,5,38.46
+spaCy_sonra,13,13,13,13,100.0

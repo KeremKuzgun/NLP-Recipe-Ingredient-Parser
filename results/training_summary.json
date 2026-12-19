@@ -1,0 +1,41 @@
+{
+    "spacy_version": "3.8.21",
+    "language": "en",
+    "model": "spaCy NER",
+    "max_epochs": 15,
+    "max_steps": 20000,
+    "patience": 2500,
+    "eval_frequency": 500,
+    "seed": 42,
+    "training_seconds": 701.7900949000032,
+    "training_minutes": 11.69650158166672,
+    "labels": [
+        "BIRIM",
+        "MALZEME",
+        "MIKTAR"
+    ],
+    "validation_scores": {
+        "ents_f": 0.9041189540000001,
+        "ents_p": 0.9022684632,
+        "ents_r": 0.9059770509,
+        "ents_per_type": {
+            "MIKTAR": {
+                "p": 1.0,
+                "r": 0.9998403321,
+                "f": 0.9999201597
+            },
+            "BIRIM": {
+                "p": 0.9396678579000001,
+                "r": 0.9861019193,
+                "f": 0.9623250807
+            },
+            "MALZEME": {
+                "p": 0.7820395738,
+                "r": 0.7644695730000001,
+                "f": 0.7731547664
+            }
+        },
+        "tok2vec_loss": 2130.7068408604,
+        "ner_loss": 33284.55078125
+    }
+}

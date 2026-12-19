@@ -1,0 +1,543 @@
+{
+  "schema_version": "1.0",
+  "analysis_type": "batch",
+  "data": {
+    "version": "V2",
+    "summary": {
+      "total_lines": 7,
+      "submitted": 6,
+      "accepted": 4,
+      "successful": 3,
+      "requires_review": 0,
+      "complex": 1,
+      "invalid": 2,
+      "skipped": 1,
+      "acceptance_pct": 66.66666666666666,
+      "duration_seconds": 0.017674800008535385,
+      "rows_per_second": 339.466358719902
+    },
+    "rows": [
+      {
+        "line_number": 1,
+        "input": "2-4 cups flour",
+        "status": "success",
+        "analysis": {
+          "original_input": "2-4 cups flour",
+          "analysis_input": "2-4 cups flour",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "changed": false,
+          "version": "V2",
+          "parser_input": "2-4 cups flour",
+          "prediction": {
+            "original_input": "2-4 cups flour",
+            "quantity_text": "2-4 cups flour",
+            "unit_text": "2-4 cups flour",
+            "package_text": "2-4 cups flour",
+            "normalized_input": "2-4 cups flour",
+            "package_size": null,
+            "compound_metadata": null,
+            "changed": false,
+            "regex": {
+              "MIKTAR": [
+                2.0,
+                4.0
+              ],
+              "BIRIM": "cup",
+              "MALZEME": "flour"
+            },
+            "spacy": {
+              "MIKTAR": [
+                2.0,
+                4.0
+              ],
+              "BIRIM": "cup",
+              "MALZEME": "flour"
+            },
+            "regex_before_postprocessing": {
+              "MIKTAR": [
+                2.0,
+                4.0
+              ],
+              "BIRIM": "cup",
+              "MALZEME": "flour"
+            },
+            "spacy_before_postprocessing": {
+              "MIKTAR": [
+                2.0,
+                4.0
+              ],
+              "BIRIM": "cup",
+              "MALZEME": "flour"
+            },
+            "raw_entities": {
+              "MIKTAR": [
+                "2-4"
+              ],
+              "BIRIM": [
+                "cups"
+              ],
+              "MALZEME": [
+                "flour"
+              ]
+            },
+            "entity_offset_source": "normalized_input",
+            "entities": [
+              {
+                "text": "2-4",
+                "label": "MIKTAR",
+                "start": 0,
+                "end": 3
+              },
+              {
+                "text": "cups",
+                "label": "BIRIM",
+                "start": 4,
+                "end": 8
+              },
+              {
+                "text": "flour",
+                "label": "MALZEME",
+                "start": 9,
+                "end": 14
+              }
+            ]
+          },
+          "structure": {
+            "original_input": "2-4 cups flour",
+            "analysis_text": "2-4 cups flour",
+            "structure": "single_or_unresolved",
+            "segments": [
+              "2-4 cups flour"
+            ],
+            "shared_measurement": null,
+            "extra_usage": null,
+            "requires_review": false,
+            "warnings": []
+          },
+          "details": {
+            "regex": {
+              "model_ingredient": "flour",
+              "ingredient_identity": "flour",
+              "restored_qualifier": null,
+              "qualifier_status": "unchanged",
+              "preparation": [],
+              "ingredient_phrase": "flour",
+              "preparation_status": "unchanged"
+            },
+            "spacy": {
+              "model_ingredient": "flour",
+              "ingredient_identity": "flour",
+              "restored_qualifier": null,
+              "qualifier_status": "unchanged",
+              "preparation": [],
+              "ingredient_phrase": "flour",
+              "preparation_status": "unchanged"
+            }
+          },
+          "detail_status": "processed",
+          "requires_review": false
+        }
+      },
+      {
+        "line_number": 2,
+        "input": "",
+        "status": "skipped",
+        "analysis": null
+      },
+      {
+        "line_number": 3,
+        "input": "1/0 cup milk",
+        "status": "invalid",
+        "analysis": {
+          "original_input": "1/0 cup milk",
+          "analysis_input": null,
+          "valid": false,
+          "errors": [
+            "Ge\u00e7ersiz kesir: Payda s\u0131f\u0131r olamaz."
+          ],
+          "warnings": [],
+          "changed": false,
+          "version": "V2",
+          "parser_input": null,
+          "prediction": null,
+          "structure": null,
+          "details": null,
+          "detail_status": "not_analyzed",
+          "requires_review": false
+        }
+      },
+      {
+        "line_number": 4,
+        "input": "1 cup milk or oat milk",
+        "status": "complex",
+        "analysis": {
+          "original_input": "1 cup milk or oat milk",
+          "analysis_input": "1 cup milk or oat milk",
+          "valid": true,
+          "errors": [],
+          "warnings": [
+            "Alternatif malzeme ifadesi tespit edildi. Sistem alternatiflerin tamam\u0131n\u0131 ayr\u0131 ayr\u0131 \u00e7\u0131karamayabilir.",
+            "\u0130kinci alternatife miktar atanmad\u0131."
+          ],
+          "changed": false,
+          "version": "V2",
+          "parser_input": "1 cup milk or oat milk",
+          "prediction": {
+            "original_input": "1 cup milk or oat milk",
+            "quantity_text": "1 cup milk or oat milk",
+            "unit_text": "1 cup milk or oat milk",
+            "package_text": "1 cup milk or oat milk",
+            "normalized_input": "1 cup milk or oat milk",
+            "package_size": null,
+            "compound_metadata": null,
+            "changed": false,
+            "regex": {
+              "MIKTAR": [
+                1.0,
+                null
+              ],
+              "BIRIM": "cup",
+              "MALZEME": "milk"
+            },
+            "spacy": {
+              "MIKTAR": [
+                1.0,
+                null
+              ],
+              "BIRIM": "cup",
+              "MALZEME": "milk"
+            },
+            "regex_before_postprocessing": {
+              "MIKTAR": [
+                1.0,
+                null
+              ],
+              "BIRIM": "cup",
+              "MALZEME": "milk"
+            },
+            "spacy_before_postprocessing": {
+              "MIKTAR": [
+                1.0,
+                null
+              ],
+              "BIRIM": "cup",
+              "MALZEME": "milk"
+            },
+            "raw_entities": {
+              "MIKTAR": [
+                "1"
+              ],
+              "BIRIM": [
+                "cup"
+              ],
+              "MALZEME": [
+                "milk"
+              ]
+            },
+            "entity_offset_source": "normalized_input",
+            "entities": [
+              {
+                "text": "1",
+                "label": "MIKTAR",
+                "start": 0,
+                "end": 1
+              },
+              {
+                "text": "cup",
+                "label": "BIRIM",
+                "start": 2,
+                "end": 5
+              },
+              {
+                "text": "milk",
+                "label": "MALZEME",
+                "start": 6,
+                "end": 10
+              }
+            ]
+          },
+          "structure": {
+            "original_input": "1 cup milk or oat milk",
+            "analysis_text": "1 cup milk or oat milk",
+            "structure": "alternatives",
+            "segments": [
+              "1 cup milk",
+              "oat milk"
+            ],
+            "shared_measurement": null,
+            "extra_usage": null,
+            "requires_review": false,
+            "warnings": [
+              "\u0130kinci alternatife miktar atanmad\u0131."
+            ]
+          },
+          "details": null,
+          "detail_status": "skipped_complex",
+          "requires_review": false
+        }
+      },
+      {
+        "line_number": 5,
+        "input": "=2+3",
+        "status": "invalid",
+        "analysis": {
+          "original_input": "=2+3",
+          "analysis_input": null,
+          "valid": false,
+          "errors": [
+            "Girdi ge\u00e7erli bir malzeme ad\u0131 i\u00e7ermiyor."
+          ],
+          "warnings": [],
+          "changed": false,
+          "version": "V2",
+          "parser_input": null,
+          "prediction": null,
+          "structure": null,
+          "details": null,
+          "detail_status": "not_analyzed",
+          "requires_review": false
+        }
+      },
+      {
+        "line_number": 6,
+        "input": "3 eggs",
+        "status": "success",
+        "analysis": {
+          "original_input": "3 eggs",
+          "analysis_input": "3 eggs",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "changed": false,
+          "version": "V2",
+          "parser_input": "3 eggs",
+          "prediction": {
+            "original_input": "3 eggs",
+            "quantity_text": "3 eggs",
+            "unit_text": "3 eggs",
+            "package_text": "3 eggs",
+            "normalized_input": "3 eggs",
+            "package_size": null,
+            "compound_metadata": null,
+            "changed": false,
+            "regex": {
+              "MIKTAR": [
+                3.0,
+                null
+              ],
+              "BIRIM": null,
+              "MALZEME": "eggs"
+            },
+            "spacy": {
+              "MIKTAR": [
+                3.0,
+                null
+              ],
+              "BIRIM": null,
+              "MALZEME": "eggs"
+            },
+            "regex_before_postprocessing": {
+              "MIKTAR": [
+                3.0,
+                null
+              ],
+              "BIRIM": null,
+              "MALZEME": "eggs"
+            },
+            "spacy_before_postprocessing": {
+              "MIKTAR": [
+                3.0,
+                null
+              ],
+              "BIRIM": null,
+              "MALZEME": "eggs"
+            },
+            "raw_entities": {
+              "MIKTAR": [
+                "3"
+              ],
+              "BIRIM": [],
+              "MALZEME": [
+                "eggs"
+              ]
+            },
+            "entity_offset_source": "normalized_input",
+            "entities": [
+              {
+                "text": "3",
+                "label": "MIKTAR",
+                "start": 0,
+                "end": 1
+              },
+              {
+                "text": "eggs",
+                "label": "MALZEME",
+                "start": 2,
+                "end": 6
+              }
+            ]
+          },
+          "structure": {
+            "original_input": "3 eggs",
+            "analysis_text": "3 eggs",
+            "structure": "single_or_unresolved",
+            "segments": [
+              "3 eggs"
+            ],
+            "shared_measurement": null,
+            "extra_usage": null,
+            "requires_review": false,
+            "warnings": []
+          },
+          "details": {
+            "regex": {
+              "model_ingredient": "eggs",
+              "ingredient_identity": "eggs",
+              "restored_qualifier": null,
+              "qualifier_status": "no_matching_rule",
+              "preparation": [],
+              "ingredient_phrase": "eggs",
+              "preparation_status": "unchanged"
+            },
+            "spacy": {
+              "model_ingredient": "eggs",
+              "ingredient_identity": "eggs",
+              "restored_qualifier": null,
+              "qualifier_status": "no_matching_rule",
+              "preparation": [],
+              "ingredient_phrase": "eggs",
+              "preparation_status": "unchanged"
+            }
+          },
+          "detail_status": "processed",
+          "requires_review": false
+        }
+      },
+      {
+        "line_number": 7,
+        "input": "1 cup jalape\u00f1o",
+        "status": "success",
+        "analysis": {
+          "original_input": "1 cup jalape\u00f1o",
+          "analysis_input": "1 cup jalape\u00f1o",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "changed": false,
+          "version": "V2",
+          "parser_input": "1 cup jalape\u00f1o",
+          "prediction": {
+            "original_input": "1 cup jalape\u00f1o",
+            "quantity_text": "1 cup jalape\u00f1o",
+            "unit_text": "1 cup jalape\u00f1o",
+            "package_text": "1 cup jalape\u00f1o",
+            "normalized_input": "1 cup jalape\u00f1o",
+            "package_size": null,
+            "compound_metadata": null,
+            "changed": false,
+            "regex": {
+              "MIKTAR": [
+                1.0,
+                null
+              ],
+              "BIRIM": "cup",
+              "MALZEME": "jalape\u00f1o"
+            },
+            "spacy": {
+              "MIKTAR": [
+                1.0,
+                null
+              ],
+              "BIRIM": "cup",
+              "MALZEME": "jalape\u00f1o"
+            },
+            "regex_before_postprocessing": {
+              "MIKTAR": [
+                1.0,
+                null
+              ],
+              "BIRIM": "cup",
+              "MALZEME": "jalape\u00f1o"
+            },
+            "spacy_before_postprocessing": {
+              "MIKTAR": [
+                1.0,
+                null
+              ],
+              "BIRIM": "cup",
+              "MALZEME": "jalape\u00f1o"
+            },
+            "raw_entities": {
+              "MIKTAR": [
+                "1"
+              ],
+              "BIRIM": [
+                "cup"
+              ],
+              "MALZEME": [
+                "jalape\u00f1o"
+              ]
+            },
+            "entity_offset_source": "normalized_input",
+            "entities": [
+              {
+                "text": "1",
+                "label": "MIKTAR",
+                "start": 0,
+                "end": 1
+              },
+              {
+                "text": "cup",
+                "label": "BIRIM",
+                "start": 2,
+                "end": 5
+              },
+              {
+                "text": "jalape\u00f1o",
+                "label": "MALZEME",
+                "start": 6,
+                "end": 14
+              }
+            ]
+          },
+          "structure": {
+            "original_input": "1 cup jalape\u00f1o",
+            "analysis_text": "1 cup jalape\u00f1o",
+            "structure": "single_or_unresolved",
+            "segments": [
+              "1 cup jalape\u00f1o"
+            ],
+            "shared_measurement": null,
+            "extra_usage": null,
+            "requires_review": false,
+            "warnings": []
+          },
+          "details": {
+            "regex": {
+              "model_ingredient": "jalape\u00f1o",
+              "ingredient_identity": "jalape\u00f1o",
+              "restored_qualifier": null,
+              "qualifier_status": "no_matching_rule",
+              "preparation": [],
+              "ingredient_phrase": "jalape\u00f1o",
+              "preparation_status": "unchanged"
+            },
+            "spacy": {
+              "model_ingredient": "jalape\u00f1o",
+              "ingredient_identity": "jalape\u00f1o",
+              "restored_qualifier": null,
+              "qualifier_status": "no_matching_rule",
+              "preparation": [],
+              "ingredient_phrase": "jalape\u00f1o",
+              "preparation_status": "unchanged"
+            }
+          },
+          "detail_status": "processed",
+          "requires_review": false
+        }
+      }
+    ]
+  }
+}

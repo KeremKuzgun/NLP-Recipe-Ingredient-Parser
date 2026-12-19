@@ -1,0 +1,101 @@
+﻿id,category,input,method,field,expected,predicted
+14,standard,6 cups roasted mushroom stock,spaCy_V1,MALZEME,roasted mushroom stock,mushroom stock
+14,standard,6 cups roasted mushroom stock,spaCy_V2,MALZEME,roasted mushroom stock,mushroom stock
+14,standard,6 cups roasted mushroom stock,spaCy_Plus,MALZEME,roasted mushroom stock,mushroom stock
+16,fraction_range,5/8 cup toasted pumpkin seeds,Regex_V1,MALZEME,pumpkin seeds,toasted pumpkin seeds
+16,fraction_range,5/8 cup toasted pumpkin seeds,Regex_V2,MALZEME,pumpkin seeds,toasted pumpkin seeds
+16,fraction_range,5/8 cup toasted pumpkin seeds,Regex_Plus,MALZEME,pumpkin seeds,toasted pumpkin seeds
+16,fraction_range,5/8 cup toasted pumpkin seeds,Regex_Plus,PREPARATION,"[""toasted""]",[]
+16,fraction_range,5/8 cup toasted pumpkin seeds,spaCy_Plus,PREPARATION,"[""toasted""]",[]
+21,fraction_range,⅝ cup buckwheat flour,spaCy_V1,MIKTAR,0.625,
+22,fraction_range,2 / 3 cup cashew milk,Regex_V1,MIKTAR,0.666667,2
+22,fraction_range,2 / 3 cup cashew milk,Regex_V1,BIRIM,cup,
+22,fraction_range,2 / 3 cup cashew milk,Regex_V1,MALZEME,cashew milk,/ 3 cup cashew milk
+22,fraction_range,2 / 3 cup cashew milk,Regex_V2,MIKTAR,0.666667,2
+22,fraction_range,2 / 3 cup cashew milk,Regex_V2,BIRIM,cup,
+22,fraction_range,2 / 3 cup cashew milk,Regex_V2,MALZEME,cashew milk,/ 3 cup cashew milk
+22,fraction_range,2 / 3 cup cashew milk,spaCy_V1,MIKTAR,0.666667,2
+22,fraction_range,2 / 3 cup cashew milk,spaCy_V1,BIRIM,cup,
+22,fraction_range,2 / 3 cup cashew milk,spaCy_V2,MIKTAR,0.666667,2
+22,fraction_range,2 / 3 cup cashew milk,spaCy_V2,BIRIM,cup,
+26,fraction_range,Two to three sprigs of tarragon,Regex_V1,MIKTAR,2-3,
+26,fraction_range,Two to three sprigs of tarragon,Regex_V1,BIRIM,sprig,
+26,fraction_range,Two to three sprigs of tarragon,Regex_V1,MALZEME,tarragon,two to three sprigs of tarragon
+26,fraction_range,Two to three sprigs of tarragon,spaCy_V1,MIKTAR,2-3,
+26,fraction_range,Two to three sprigs of tarragon,spaCy_V1,MALZEME,tarragon,
+27,fraction_range,One and a half cups wild rice,Regex_V1,MIKTAR,1.5,
+27,fraction_range,One and a half cups wild rice,Regex_V1,BIRIM,cup,
+27,fraction_range,One and a half cups wild rice,Regex_V1,MALZEME,wild rice,one and a half cups wild rice
+27,fraction_range,One and a half cups wild rice,Regex_Plus,MALZEME,wild rice,
+27,fraction_range,One and a half cups wild rice,Regex_Plus,PREPARATION,[],null
+27,fraction_range,One and a half cups wild rice,spaCy_V1,MIKTAR,1.5,
+27,fraction_range,One and a half cups wild rice,spaCy_V1,BIRIM,cup,
+27,fraction_range,One and a half cups wild rice,spaCy_V1,MALZEME,wild rice,one and a half cups wild rice
+27,fraction_range,One and a half cups wild rice,spaCy_Plus,MALZEME,wild rice,
+27,fraction_range,One and a half cups wild rice,spaCy_Plus,PREPARATION,[],null
+28,fraction_range,Half a teaspoon of cumin seeds,Regex_V1,MIKTAR,0.5,
+28,fraction_range,Half a teaspoon of cumin seeds,Regex_V1,BIRIM,teaspoon,
+28,fraction_range,Half a teaspoon of cumin seeds,Regex_V1,MALZEME,cumin seeds,half a teaspoon of cumin seeds
+28,fraction_range,Half a teaspoon of cumin seeds,spaCy_V1,MIKTAR,0.5,
+28,fraction_range,Half a teaspoon of cumin seeds,spaCy_V1,BIRIM,teaspoon,
+28,fraction_range,Half a teaspoon of cumin seeds,spaCy_V1,MALZEME,cumin seeds,
+30,fraction_range,⅖ cup hazelnut flour,Regex_V1,MIKTAR,0.4,
+30,fraction_range,⅖ cup hazelnut flour,Regex_V1,BIRIM,cup,
+30,fraction_range,⅖ cup hazelnut flour,Regex_V1,MALZEME,hazelnut flour,⅖ cup hazelnut flour
+30,fraction_range,⅖ cup hazelnut flour,Regex_V2,MIKTAR,0.4,
+30,fraction_range,⅖ cup hazelnut flour,Regex_V2,BIRIM,cup,
+30,fraction_range,⅖ cup hazelnut flour,Regex_V2,MALZEME,hazelnut flour,⅖ cup hazelnut flour
+30,fraction_range,⅖ cup hazelnut flour,spaCy_V1,MIKTAR,0.4,INVALID: ⅖
+30,fraction_range,⅖ cup hazelnut flour,spaCy_V2,MIKTAR,0.4,INVALID: ⅖
+31,missing_quantity_unit,6 ripe apricots,spaCy_V1,MALZEME,ripe apricots,apricots
+31,missing_quantity_unit,6 ripe apricots,spaCy_V2,MALZEME,ripe apricots,apricots
+31,missing_quantity_unit,6 ripe apricots,spaCy_Plus,MALZEME,ripe apricots,apricots
+35,missing_quantity_unit,8 fresh figs,Regex_V1,MALZEME,fresh figs,figs
+35,missing_quantity_unit,8 fresh figs,Regex_V2,MALZEME,fresh figs,figs
+35,missing_quantity_unit,8 fresh figs,Regex_Plus,MALZEME,fresh figs,figs
+35,missing_quantity_unit,8 fresh figs,spaCy_V1,MALZEME,fresh figs,figs
+35,missing_quantity_unit,8 fresh figs,spaCy_V2,MALZEME,fresh figs,figs
+35,missing_quantity_unit,8 fresh figs,spaCy_Plus,MALZEME,fresh figs,figs
+36,missing_quantity_unit,Ground cardamom,spaCy_V1,MALZEME,ground cardamom,cardamom
+36,missing_quantity_unit,Ground cardamom,spaCy_V2,MALZEME,ground cardamom,cardamom
+36,missing_quantity_unit,Ground cardamom,spaCy_Plus,MALZEME,ground cardamom,cardamom
+40,missing_quantity_unit,Fresh purple basil leaves,Regex_V1,MALZEME,fresh purple basil leaves,purple basil leaves
+40,missing_quantity_unit,Fresh purple basil leaves,Regex_V2,MALZEME,fresh purple basil leaves,purple basil leaves
+40,missing_quantity_unit,Fresh purple basil leaves,Regex_Plus,MALZEME,fresh purple basil leaves,purple basil leaves
+40,missing_quantity_unit,Fresh purple basil leaves,spaCy_V1,MALZEME,fresh purple basil leaves,purple basil leaves
+40,missing_quantity_unit,Fresh purple basil leaves,spaCy_V2,MALZEME,fresh purple basil leaves,purple basil leaves
+40,missing_quantity_unit,Fresh purple basil leaves,spaCy_Plus,MALZEME,fresh purple basil leaves,purple basil leaves
+41,ingredient_preparation,3 cups coarsely grated manchego cheese,Regex_V1,MALZEME,manchego cheese,coarsely grated manchego cheese
+43,ingredient_preparation,2 tablespoons softened almond butter,Regex_V1,MALZEME,almond butter,softened almond butter
+44,ingredient_preparation,4 cups washed and sliced leeks,Regex_V1,MALZEME,leeks,washed and sliced leeks
+44,ingredient_preparation,4 cups washed and sliced leeks,Regex_V2,MALZEME,leeks,washed and sliced leeks
+45,ingredient_preparation,"1 cup edamame, shelled",Regex_Plus,PREPARATION,"[""shelled""]",[]
+45,ingredient_preparation,"1 cup edamame, shelled",spaCy_Plus,PREPARATION,"[""shelled""]",[]
+46,ingredient_preparation,3 teaspoons dried thyme,spaCy_V1,MALZEME,dried thyme,thyme
+46,ingredient_preparation,3 teaspoons dried thyme,spaCy_V2,MALZEME,dried thyme,thyme
+47,ingredient_preparation,2 cups frozen blackberries,spaCy_V1,MALZEME,frozen blackberries,blackberries
+47,ingredient_preparation,2 cups frozen blackberries,spaCy_V2,MALZEME,frozen blackberries,blackberries
+47,ingredient_preparation,2 cups frozen blackberries,spaCy_Plus,MALZEME,frozen blackberries,blackberries
+48,ingredient_preparation,150 grams finely shredded cabbage,Regex_V1,MALZEME,cabbage,finely shredded cabbage
+50,ingredient_preparation,3 tablespoons freshly squeezed lime juice,Regex_V1,MALZEME,lime juice,freshly squeezed lime juice
+50,ingredient_preparation,3 tablespoons freshly squeezed lime juice,Regex_V2,MALZEME,lime juice,freshly squeezed lime juice
+51,package_metric,2 (13-ounce) cans artichoke hearts,Regex_V1,BIRIM,can,
+51,package_metric,2 (13-ounce) cans artichoke hearts,Regex_V1,MALZEME,artichoke hearts,cans artichoke hearts
+52,package_metric,1 (330 ml) bottle sparkling water,Regex_V1,BIRIM,bottle,
+52,package_metric,1 (330 ml) bottle sparkling water,Regex_V1,MALZEME,sparkling water,bottle sparkling water
+53,package_metric,3 (200 g) packages rice noodles,Regex_V1,BIRIM,package,
+53,package_metric,3 (200 g) packages rice noodles,Regex_V1,MALZEME,rice noodles,packages rice noodles
+56,package_metric,1.25 kg butternut squash,spaCy_V1,BIRIM,kilogram,
+57,package_metric,1.5 litres mushroom broth,Regex_V1,BIRIM,liter,
+57,package_metric,1.5 litres mushroom broth,Regex_V1,MALZEME,mushroom broth,litres mushroom broth
+57,package_metric,1.5 litres mushroom broth,spaCy_V1,BIRIM,liter,
+58,package_metric,1 2-inch piece of turmeric root,Regex_V1,BIRIM,2-inch piece,
+58,package_metric,1 2-inch piece of turmeric root,Regex_V1,MALZEME,turmeric root,2-inch piece of turmeric root
+58,package_metric,1 2-inch piece of turmeric root,spaCy_V1,BIRIM,2-inch piece,piece
+59,package_metric,2 (100 g) bags baby kale,Regex_V1,BIRIM,bag,
+59,package_metric,2 (100 g) bags baby kale,Regex_V1,MALZEME,baby kale,bags baby kale
+59,package_metric,2 (100 g) bags baby kale,spaCy_V1,BIRIM,bag,
+60,package_metric,80 grammes pistachios,Regex_V1,BIRIM,gram,
+60,package_metric,80 grammes pistachios,Regex_V1,MALZEME,pistachios,grammes pistachios
+60,package_metric,80 grammes pistachios,spaCy_V1,BIRIM,gram,
+60,package_metric,80 grammes pistachios,spaCy_V1,MALZEME,pistachios,grammes pistachios

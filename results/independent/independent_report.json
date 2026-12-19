@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-15T19:47:54.725295",
+  "dataset_size": 60,
+  "dataset_sha256": "d23309bd7d036febf8936773087f3db99d225d9481eaac44eb664a0191c0eccb",
+  "dataset_type": "assistant_generated_synthetic",
+  "review_status": "assistant_checked_human_review_unconfirmed",
+  "source_counts": {
+    "assistant_generated_pending_review": 60
+  },
+  "frozen_file_count": 39,
+  "frozen_files_unchanged": true,
+  "normalized_overlap_count": 0,
+  "rejected_inputs": 0,
+  "review_inputs": 1,
+  "methods": [
+    "Regex_V1",
+    "Regex_V2",
+    "Regex_Plus",
+    "spaCy_V1",
+    "spaCy_V2",
+    "spaCy_Plus"
+  ],
+  "limitations": [
+    "Small synthetic evaluation dataset.",
+    "Independent human annotation not confirmed.",
+    "No exact normalized overlap does not exclude semantic similarity.",
+    "Results are not directly comparable to NYT annotation scores.",
+    "Plus systems include rule-based enrichment, not model retraining.",
+    "Unavailable preparation predictions are counted as incorrect."
+  ]
+}

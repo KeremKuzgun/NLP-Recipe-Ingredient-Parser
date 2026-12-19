@@ -1,0 +1,7 @@
+﻿method,field,improved,regressed,net_change
+Regex,MIKTAR,16,15,1
+Regex,BIRIM,15,7,8
+Regex,MALZEME,114,16,98
+spaCy,MIKTAR,16,15,1
+spaCy,BIRIM,10,11,-1
+spaCy,MALZEME,9,1,8

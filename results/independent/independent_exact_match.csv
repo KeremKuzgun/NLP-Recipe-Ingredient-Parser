@@ -1,0 +1,7 @@
+﻿method,correct_rows,total_rows,exact_match_pct
+Regex_V1,40,60,66.66666666666666
+Regex_V2,53,60,88.33333333333333
+Regex_Plus,56,60,93.33333333333333
+spaCy_V1,42,60,70.0
+spaCy_V2,51,60,85.0
+spaCy_Plus,53,60,88.33333333333333

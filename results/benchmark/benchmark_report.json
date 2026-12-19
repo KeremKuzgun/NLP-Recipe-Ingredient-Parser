@@ -1,0 +1,31 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "packages": {
+    "spacy": "3.8.21",
+    "pandas": "3.1.2"
+  },
+  "dataset": "val.csv",
+  "dataset_sha256": "08da71da0ad0fb0ce93da573454ceb3071a8e3ccd59298dee0d95451fde04261",
+  "sample_size": 1000,
+  "random_seed": 42,
+  "warmup_size": 30,
+  "repeats": 3,
+  "model_load_seconds": 0.27212480001617223,
+  "model_pipeline": [
+    "tok2vec",
+    "ner"
+  ],
+  "total_predictions": 21000,
+  "frozen_file_count": 39,
+  "frozen_files_unchanged": true,
+  "limitations": [
+    "Single machine benchmark.",
+    "Sequential inference, no batching.",
+    "Model loading excluded from row latency.",
+    "Model loading time is not a cold-start benchmark.",
+    "Combined systems perform additional work.",
+    "Plus may reject inputs before model inference."
+  ]
+}

@@ -1,0 +1,92 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# IDE and operating system
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+*.zip
+*.rar/
+*.7z
+
+# Redundant model
+/models/model-last/
+
+# Unfinished external test
+/collect_external_test.py
+/clean_external_test.py
+/data/external_test/
+/results/external_test/
+
+# Generated test logs
+/tests/logs/
+
+# Dataset - exclude raw and generated NYT files
+/data/*
+!/data/README.md
+!/data/independent/
+
+# Academic results - explicit allowlist
+/results/*
+!/results/category_comparison.png
+!/results/f1_comparison.png
+!/results/category_error_analysis.csv
+!/results/comparison_metrics.csv
+!/results/exact_match.csv
+!/results/field_error_analysis.csv
+!/results/joint_results.csv
+!/results/error_examples.csv
+!/results/training_summary.json
+!/results/v2_combined_summary.csv
+!/results/v2_combined_regressions.csv
+!/results/v2_compound_unit_summary.csv
+!/results/v2_ingredient_summary.csv
+!/results/v2_package_summary.csv
+!/results/v2_quantity_summary.csv
+!/results/v2_full_exact_match.csv
+!/results/v2_full_f1_comparison.csv
+!/results/v2_full_field_changes.csv
+!/results/v2_full_metrics.csv
+!/results/v2_full_row_changes.csv
+
+# Ablation study
+!/results/ablation/
+
+# Benchmark
+!/results/benchmark/
+/results/benchmark/*
+!/results/benchmark/benchmark_summary.csv
+!/results/benchmark/benchmark_repeats.csv
+!/results/benchmark/benchmark_report.json
+
+# 60-example synthetic additional experiment
+!/results/independent/

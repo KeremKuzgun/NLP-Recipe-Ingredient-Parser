@@ -1,0 +1,16 @@
+﻿group,input,gold_MIKTAR,Regex_MIKTAR,spaCy_MIKTAR,gold_BIRIM,Regex_BIRIM,spaCy_BIRIM,gold_MALZEME,Regex_MALZEME,spaCy_MALZEME,Regex_exact_match,spaCy_exact_match
+Sadece Regex dogru,"Fritos, for serving, optional",,,,,,,fritos,fritos,,True,False
+Sadece Regex dogru,"2 cups dried hominy, soaked in a couple of changes of water for 8 to 12 hours",2,2,2,cup,cup,cup,dried hominy,dried hominy,hominy,True,False
+Sadece Regex dogru,"1/4 cup drained capers, chopped",0.25,0.25,0.25,cup,cup,cup,drained capers,drained capers,capers,True,False
+Sadece Regex dogru,"1 pound spaghetti, tagliatelle or linguine, cooked to taste",1,1,1,pound,pound,pound,spaghetti,spaghetti,"spaghetti, tagliatelle or linguine",True,False
+Sadece Regex dogru,4 slices thinly sliced smoked ham,4,4,4,slice,slice,slice,smoked ham,smoked ham,ham,True,False
+Sadece spaCy dogru,Slivered almonds to sprinkle over the loaves,,,,,,,almonds,slivered almonds to sprinkle over the loaves,almonds,False,True
+Sadece spaCy dogru,1 1/4 cups boiling water,1.25,1.25,1.25,cup,cup,cup,water,boiling water,water,False,True
+Sadece spaCy dogru,3 cups very thinly sliced onions,3,3,3,cup,cup,cup,onions,very thinly sliced onions,onions,False,True
+Sadece spaCy dogru,"1/2 teaspoon dried oregano, preferably Mexican",0.5,0.5,0.5,teaspoon,teaspoon,teaspoon,oregano,dried oregano,oregano,False,True
+Sadece spaCy dogru,1/2 to 1/3 cup nonfat or lowfat buttermilk,0.5-0.33,0.5-0.333333,0.5-0.333333,cup,cup,cup,buttermilk,nonfat,buttermilk,False,True
+Her ikisi yanlis,2 pounds fresh green beans or haricots verts,2,2,2,pound,pound,pound,beans,green beans,green beans,False,False
+Her ikisi yanlis,"1 2-inch piece ginger, peeled and finely chopped",1,1,1,2-inch piece,,piece,ginger,2-inch piece ginger,ginger,False,False
+Her ikisi yanlis,"4 to 8 thin slices baguette, toasted and rubbed with a cut clove or garlic",4,4-8,4-8,slice,,slice,"baguette, toasted and rubbed with a cut clove or garlicbaguette, toasted and rubbed with a cut clove or garlic",thin slices baguette,baguette,False,False
+Her ikisi yanlis,"2 links linguica sausage, about 6 ounces each, halved (see note)",2,2,2,link,,links,linguica sausage,links linguica sausage,linguica sausage,False,False
+Her ikisi yanlis,1 3/4 cups mashed sweet potatoes,1.75,1.75,1.75,cup,cup,cup,potatoes,mashed sweet potatoes,sweet potatoes,False,False

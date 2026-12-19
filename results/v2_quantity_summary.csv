@@ -1,0 +1,5 @@
+﻿method,total,MIKTAR_correct,MIKTAR_pct,BIRIM_correct,BIRIM_pct,MALZEME_correct,MALZEME_pct,EXACT_correct,EXACT_pct
+Regex_V1,20,8,40.0,12,60.0,8,40.0,8,40.0
+Regex_V2,20,20,100.0,20,100.0,18,90.0,18,90.0
+spaCy_V1,20,8,40.0,15,75.0,14,70.0,8,40.0
+spaCy_V2,20,20,100.0,20,100.0,20,100.0,20,100.0

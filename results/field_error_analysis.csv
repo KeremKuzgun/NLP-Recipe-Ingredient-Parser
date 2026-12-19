@@ -1,0 +1,4 @@
+﻿field,regex_errors,spacy_errors,both_correct,regex_only_correct,spacy_only_correct,both_wrong
+MIKTAR,549,549,7383,3,3,546
+BIRIM,958,838,6831,146,266,692
+MALZEME,3895,2241,3653,387,2041,1854

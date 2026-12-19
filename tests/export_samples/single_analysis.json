@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "analysis_type": "single",
+  "data": {
+    "original_input": "1/2 cup melted butter",
+    "analysis_input": "1/2 cup melted butter",
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "changed": false,
+    "version": "V2",
+    "parser_input": "1/2 cup melted butter",
+    "prediction": {
+      "original_input": "1/2 cup melted butter",
+      "quantity_text": "1/2 cup melted butter",
+      "unit_text": "1/2 cup melted butter",
+      "package_text": "1/2 cup melted butter",
+      "normalized_input": "1/2 cup melted butter",
+      "package_size": null,
+      "compound_metadata": null,
+      "changed": false,
+      "regex": {
+        "MIKTAR": [
+          0.5,
+          null
+        ],
+        "BIRIM": "cup",
+        "MALZEME": "butter"
+      },
+      "spacy": {
+        "MIKTAR": [
+          0.5,
+          null
+        ],
+        "BIRIM": "cup",
+        "MALZEME": "butter"
+      },
+      "regex_before_postprocessing": {
+        "MIKTAR": [
+          0.5,
+          null
+        ],
+        "BIRIM": "cup",
+        "MALZEME": "melted butter"
+      },
+      "spacy_before_postprocessing": {
+        "MIKTAR": [
+          0.5,
+          null
+        ],
+        "BIRIM": "cup",
+        "MALZEME": "butter"
+      },
+      "raw_entities": {
+        "MIKTAR": [
+          "1/2"
+        ],
+        "BIRIM": [
+          "cup"
+        ],
+        "MALZEME": [
+          "butter"
+        ]
+      },
+      "entity_offset_source": "normalized_input",
+      "entities": [
+        {
+          "text": "1/2",
+          "label": "MIKTAR",
+          "start": 0,
+          "end": 3
+        },
+        {
+          "text": "cup",
+          "label": "BIRIM",
+          "start": 4,
+          "end": 7
+        },
+        {
+          "text": "butter",
+          "label": "MALZEME",
+          "start": 15,
+          "end": 21
+        }
+      ]
+    },
+    "structure": {
+      "original_input": "1/2 cup melted butter",
+      "analysis_text": "1/2 cup melted butter",
+      "structure": "single_or_unresolved",
+      "segments": [
+        "1/2 cup melted butter"
+      ],
+      "shared_measurement": null,
+      "extra_usage": null,
+      "requires_review": false,
+      "warnings": []
+    },
+    "details": {
+      "regex": {
+        "model_ingredient": "butter",
+        "ingredient_identity": "butter",
+        "restored_qualifier": null,
+        "qualifier_status": "unchanged",
+        "preparation": [
+          "melted"
+        ],
+        "ingredient_phrase": "melted butter",
+        "preparation_status": "preparation_extracted"
+      },
+      "spacy": {
+        "model_ingredient": "butter",
+        "ingredient_identity": "butter",
+        "restored_qualifier": null,
+        "qualifier_status": "unchanged",
+        "preparation": [
+          "melted"
+        ],
+        "ingredient_phrase": "melted butter",
+        "preparation_status": "preparation_extracted"
+      }
+    },
+    "detail_status": "processed",
+    "requires_review": false
+  }
+}

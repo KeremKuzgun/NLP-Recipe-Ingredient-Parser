@@ -1,0 +1,5 @@
+﻿group,count,percentage
+Her ikisi dogru,3386,42.67170762444864
+Sadece Regex dogru,329,4.146187775677379
+Sadece spaCy dogru,1634,20.592312539382483
+Her ikisi yanlis,2586,32.5897920604915

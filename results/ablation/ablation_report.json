@@ -1,0 +1,55 @@
+{
+  "dataset": "val.csv",
+  "dataset_sha256": "08da71da0ad0fb0ce93da573454ceb3071a8e3ccd59298dee0d95451fde04261",
+  "dataset_size": 7935,
+  "configurations": 7,
+  "variants": {
+    "V1": [],
+    "V2_full": [
+      "compound",
+      "ingredient",
+      "package",
+      "quantity",
+      "unit"
+    ],
+    "without_quantity": [
+      "compound",
+      "ingredient",
+      "package",
+      "unit"
+    ],
+    "without_unit": [
+      "compound",
+      "ingredient",
+      "package",
+      "quantity"
+    ],
+    "without_package": [
+      "compound",
+      "ingredient",
+      "quantity",
+      "unit"
+    ],
+    "without_compound": [
+      "ingredient",
+      "package",
+      "quantity",
+      "unit"
+    ],
+    "without_ingredient": [
+      "compound",
+      "package",
+      "quantity",
+      "unit"
+    ]
+  },
+  "frozen_file_count": 39,
+  "frozen_files_unchanged": true,
+  "evaluation_script_sha256": "30033593fe5a614dfc513ee12f9fa175909ca8977eeff546dd01a9ef6a21f68f",
+  "limitations": [
+    "Validation set used, not independent test.",
+    "Leave-one-out effects depend on other layers.",
+    "No retraining performed.",
+    "Plus enrichment layers are not evaluated."
+  ]
+}
