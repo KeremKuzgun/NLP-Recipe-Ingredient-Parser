@@ -4,7 +4,7 @@
 
 Natural Language Processing course project.
 
-Developed by **Kerem Kuzgun**.
+Developed by **Kerem Kuzgun** and **Furkan Akteke**
 
 ## Overview
 
@@ -360,7 +360,7 @@ Method agreement does not guarantee prediction accuracy.
 
 ## Author
 
-**Kerem Kuzgun**
+**Kerem Kuzgun** and **Furkan Akteke**
 
 Computer Engineering
 
